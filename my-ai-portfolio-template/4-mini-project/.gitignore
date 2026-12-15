@@ -1,2 +1,23 @@
-.grokenv/
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+.groqenv/
+
+# Environment variables and API keys
 .env
+.env.*
+!.env.example
+
+# Streamlit
+.streamlit/secrets.toml
+
+# IDE files
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
