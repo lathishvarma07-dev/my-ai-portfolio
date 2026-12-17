@@ -30,8 +30,10 @@ The weak prompt did not specify the recipient, reason for leave, duration, or ex
 Added a specific role, task, context, audience, word limit, formal tone, and subject-line requirement. The improved prompt clearly explained the reason for leave and the student's commitment to completing missed work
 ## Result after change
 Improved 
-Tool	| Before Average|After Average
-Gemini|3.50/5|4.75/5
-Copilot|3.75/5|4.50/5
+| Tool | Before Average| After Average|
+|------|---------------|--------------|
+| Gemini | before |3.50/5 |4.75/5 |
+| Copilot | before |3.75/5| 4.50/5|
+
 ## Honest conclusion
 The improved prompt generated more professional and structured email responses across all four AI tools.  Gemini achieved 4.75/5, while Copilot achieved 4.50/5. Adding role, context, audience, tone, and formatting requirements helped the AI tools understand the purpose of the email more effectively.
