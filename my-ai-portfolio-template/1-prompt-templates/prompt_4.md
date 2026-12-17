@@ -1,4 +1,5 @@
 **Prompt 04**: Role and Format
+
 **Task**: Write a professional email asking for 2 days of leave.
 
 **Weak prompt (before)**
